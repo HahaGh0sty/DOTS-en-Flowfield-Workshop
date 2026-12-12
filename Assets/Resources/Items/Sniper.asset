@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd1fae121e6f40ac9fb22fe874f5ce65, type: 3}
+  m_Name: Sniper
+  m_EditorClassIdentifier: 
+  icon: {fileID: 2800000, guid: 73f6d0e59da0aa64fbd0a98d103ea612, type: 3}
+  itemName: Sniper
+  canBuildOnCrystal: 0
+  itemPrefab: {fileID: 4777323317117368889, guid: b7370dcfd215ced459b113b92008ee1f, type: 3}
